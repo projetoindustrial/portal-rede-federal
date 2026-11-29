@@ -16,4 +16,5 @@
 - [llms-full.txt](https://projetoindustrial.github.io/portal-rede-federal/llms-full.txt)
 
 ## Aviso
+Sobreposição: as 8.587 linhas do censo PNP também estão no [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/) (13.395 registros: 4.808 ofertas atuais + 8.587 do censo); não some os números dos dois.
 Censo é histórico (2023), sem garantia de vaga aberta; disponibilidade nos sites foi pesquisada em 2026. Confirme no site da instituição.
