@@ -22,7 +22,7 @@ Censo é histórico (2023), sem garantia de vaga aberta; disponibilidade nos sit
 <!-- relacionados:inicio -->
 ## Relacionados
 
-- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): cursos gratuitos em 62 trilhas
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
 - [Eventos industriais](https://projetoindustrial.github.io/eventos-industriais/): fontes de palestras, webinars e eventos
 - [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
