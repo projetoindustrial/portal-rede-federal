@@ -180,7 +180,7 @@ function viewGeral(){
   });
 
   html += `<h2 class="section-title">Onde a matrícula se concentra</h2>
-    <p class="section-sub">Sul reúne 8 instituições e mais matrícula que Sudeste e Nordeste somados — escala não segue número de institutos.</p>`;
+    <p class="section-sub">Sul reúne 8 instituições e mais matrículas somadas que qualquer outra região — escala não segue número de institutos.</p>`;
   const regMat = {};
   DADOS.reg_eixo.forEach(r=>{ regMat[r.r] = (regMat[r.r]||0) + (r.mat||0); });
   const maxReg = Math.max(...Object.values(regMat));
