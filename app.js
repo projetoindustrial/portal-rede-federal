@@ -131,7 +131,7 @@ function viewGeral(){
 
   let html = `
     <div class="stats">
-      <div><b>${fmt(totalOfertas)}</b>ofertas mapeadas (2004-2023)</div>
+      <div><b>${fmt(totalOfertas)}</b>ofertas mapeadas (2004-2024)</div>
       <div><b>${fmt(totalMat)}</b>matrículas somadas</div>
       <div><b>${fmt(totalCursosEad)}</b>cursos no catálogo atual (2026)</div>
     </div>
@@ -209,7 +209,7 @@ function viewTemas(){
   }
   const maxMat = Math.max(...DADOS.eixos.map(e=>e.mat||0));
   let html = `<h2 class="section-title">O que você quer aprender?</h2>
-    <p class="section-sub">13 grandes áreas cobrindo toda a rede — não só EaD. Toque num tema pra ver os cursos.</p>`;
+    <p class="section-sub">14 grandes áreas cobrindo toda a rede — não só EaD. Toque num tema pra ver os cursos.</p>`;
   eixos.sort((a,b)=>(b.mat||0)-(a.mat||0));
   eixos.forEach(e=>{
     const w = Math.round(100*(e.mat||0)/maxMat);
@@ -308,7 +308,7 @@ function viewMapa(){
 
 // ---------------- ABA: INSTITUIÇÕES ----------------
 const ORDENACOES = [
-  {id:'mat', label:'Matrícula total', get:i=>i.mat},
+  {id:'mat', label:'Matrículas somadas', get:i=>i.mat},
   {id:'conc', label:'Taxa de conclusão', get:i=>i.taxa_conclusao||0},
   {id:'eixos', label:'Diversidade de temas', get:i=>i.n_eixos},
   {id:'recente', label:'Crescimento recente', get:i=>i.mat_recente},
@@ -460,7 +460,7 @@ function viewEstados(){
       ['Cursos distintos', fmt(e1.n_cursos), fmt(e2.n_cursos)],
       ['Temas diferentes', fmt(e1.n_eixos), fmt(e2.n_eixos)],
       ['Matrículas', fmt(e1.mat), fmt(e2.mat)],
-      ['Taxa de conclusão', conc1+'%', conc2+'%'],
+      ['Taxa de conclusão (conclusões ÷ matrículas)', conc1+'%', conc2+'%'],
       ['Taxa de evasão', evasao1+'%', evasao2+'%'],
       ['Tema mais forte', esc(e1.top_eixo||'—'), esc(e2.top_eixo||'—')],
     ];
